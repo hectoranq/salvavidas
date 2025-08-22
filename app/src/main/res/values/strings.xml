@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">salvavidas</string>
+
+        <string name="language">Español</string>
+        <string name="guide">Ayuda</string>
+        <string name="country">País</string>
+        <string name="select_country_code">Selecciona el código de país</string>
+        <string name="no_country_code">No se pudo obtener el código de país</string>
+        <string name="select_button_color">Selecciona el color del botón</string>
+        <string name="web">Pagina web</string>
+        <string name="unknown">Desconocido</string>
+        <string name="not_found_devices">No se encontraron dispositivos</string>
+        <string name="bluetooth_off">Bluetooth apagado</string>
+        <string name="turn_on">Encender</string>
+        <string name="connect">Conectar</string>
+        <string name="message_strategy">Modo de envio de mensajes</string>
+        <string name="whatsapp">Enviar por WhatsApp</string>
+        <string name="disclaimer">Aclaración: La tarifa por mensaje está basada en el plan de tu operador telefónico.</string>
+        <string name="saved">Guardado</string>
+        <string name="logout">Cerrar sesión</string>
+        <string name="custom_number">Número personalizado</string>
+        <string name="red_button">Use este botón de pánico si su vida está en riesgo</string>
+        <string name="yellow_button">Use este botón si necesita ayuda (Ej: Llanta pinchada)</string>
+        <string name="green_button">Use este botón en caso de emergencia natural</string>
+        <string name="blue_button">Use este botón para avisar que llegó bien a su destino</string>
+        <string name="hint_language_dropdown">Selecciona un idioma</string>
+        <string name="example">Ejemplo</string>
+        <string name="home">Inicio</string>
+        <string name="sync">Dispositivos</string>
+        <string name="empty_contacts">No hay contactos guardados</string>
+        <string name="contacts">Contactos</string>
+        <string name="settings">Configuración</string>
+        <string name="help">Política de privacidad</string>
+        <string name="settings_language">Idioma</string>
+        <string name="my_location">Mi ubicación</string>
+        <string name="show_terms">Ver términos y condiciones</string>
+        <string name="subscriptions">Suscripciones</string>
+        <string name="continue_without_subscription">Continuar sin suscripción</string>
+        <string name="accept_terms">Acepto los términos y condiciones</string>
+        <string name="settings_custom_message">Mensaje personalizado</string>
+        <string name="red_button_message">Necesito auxilio urgente! mi vida está en riesgo, estoy en la ubicación señalada</string>
+        <string name="yellow_button_message">Necesito ayuda! estoy en la ubicación señalada</string>
+        <string name="green_button_message">Estoy en una zona de desastre natural o conflicto social en la ubicación señalada</string>
+        <string name="blue_button_message">Llegué bien a destino, estoy en la ubicación señalada</string>
+        <string name="success_sent">Mensaje enviado con éxito</string>
+        <string name="error_sent">Error al enviar el mensaje</string>
+        <string name="sending">Enviando...</string>
+        <string name="terms">POLÍTICA DE PRIVACIDAD DE LA APP SALVAVIDAS\n\nEl uso de la aplicación Salvavidas, en adelante llamada APP, se realiza bajo la responsabilidad del usuario. La aplicación se proporciona tal cual y no ofrecemos garantía de su funcionamiento correcto en todo momento. Nos deslindamos de cualquier responsabilidad por cualquier daño directo, indirecto, incidental, especial, consecuente u otro tipo de daño que pueda surgir del uso de la aplicación. Al descargar y utilizar Salvavidas, el usuario acepta estos términos y se compromete a utilizar la aplicación de manera responsable y consciente de sus capacidades y limitaciones.\n\nPolíticas de uso de la APP:\n\n1. Finalidad de la recogida de los datos personales: Los datos personales recogidos a través de la APP se utilizarán únicamente con el fin de ofrecer los servicios y funcionalidades de la APP, así como para mejorar la experiencia del usuario.\n\n2. El responsable del tratamiento de los datos personales recogidos es realizada por Google Play Services.\n\n3. Legitimación para el tratamiento de los datos: los datos personales se basan en la localización y el envío de SMS a los contactos, solo se harán bajo el consentimiento del usuario. La APP no guarda ni procesa estos datos.\n\n4. Destinatarios de los datos: Los datos personales recogidos a través de la APP, son utilizados de manera local, no serán cedidos a terceros, los servicios ofrecidos por la APP o cuando exista una obligación legal para hacerlo.\n\n5. Periodo de conservación de los datos: Los datos personales recogidos a través de la APP se conservarán solamente durante el tiempo necesario para cumplir con la finalidad para la que fueron recogidos, o hasta que el usuario solicite su supresión dentro de la APP o la eliminación de la APP.\n\n6. Ejercicio de derechos: Los usuarios de la APP tienen derecho a acceder, rectificar, suprimir, limitar el tratamiento, portar sus datos y oponerse al tratamiento de los mismos.\n\n7. Consentimiento específico: La APP solicitará el consentimiento específico de los usuarios para acceder a sus datos personales: contactos y números de teléfono, informando de manera clara y transparente sobre la finalidad de dicha solicitud.\n\n8. Datos de menores y geolocalización: La APP no recopilará ni almacenará datos de menores (13 años de edad) sin el consentimiento expreso de sus padres o tutores legales, y solo utilizará servicios de geolocalización con el consentimiento previo de los usuarios y respetando su privacidad.\n\nDeslindar responsabilidad\n\n1. Limitación de responsabilidad: los desarrolladores de la APP no serán responsables de los daños causados por el mal uso de la aplicación por parte de los usuarios, ni de la pérdida de datos o información personal.\n\n2. Uso a propio riesgo: los usuarios que utilizan la APP bajo su propio riesgo, y los desarrolladores de la APP no garantizan la disponibilidad, precisión o seguridad de la misma en todo momento.\n\n3. Exclusión de garantías: Declaramos que los desarrolladores de la APP no otorgan ninguna garantía sobre la calidad ya que depende del proveedor de servicios móviles, el funcionamiento o idoneidad de la APP para un propósito particular fuera de la funcionalidad propia de la APP, y que el usuario asume la responsabilidad de su uso.\n\n4. Indemnización: Se establece que el usuario deberá indemnizar a los desarrolladores de la APP por cualquier reclamación, demanda o daño que surja como resultado de su uso indebido de la APP.\n\n5. Modificación de los términos: Se reserva el derecho de modificar los términos y condiciones de uso en cualquier momento, sin previo aviso, para adaptarse a cambios legales o necesidades de los desarrolladores de la APP.</string>
+    <string name="SubscriptionsFree">"Prueba gratis 1 semana "</string>
+    <string name="SubscriptionsBasic">3 meses - 5.90 USD</string>
+    <string name="SubscriptionsStandard">6 meses 8.90 USD</string>
+    <string name="SubscriptionsPremium">Un año 11.90 USD</string>
+    <string name="SubscripcionsPermanent">Permanente 24.90 USD</string>
+    <string name="SubscriptionsTitle">Elige tu suscripción</string>
+    <string name="LabelSession">Iniciar Sesión</string>
+    <string name="LabelRegistro">Registrarse</string>
+
+
+</resources>

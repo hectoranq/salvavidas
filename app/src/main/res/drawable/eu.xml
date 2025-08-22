@@ -1,0 +1,1519 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:viewportWidth="810"
+    android:viewportHeight="540"
+    android:width="810dp"
+    android:height="540dp">
+    <path
+        android:pathData="M0 0h810v540H0z"
+        android:fillColor="#003399" />
+    <group
+        android:scaleX="30"
+        android:scaleY="30"
+        android:translateX="405"
+        android:translateY="270">
+        <group
+            android:translateY="-6">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:translateY="6">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:translateX="-6">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:rotation="36"
+            android:scaleX="-1"
+            android:scaleY="-1"
+            android:translateX="-3.000109"
+            android:translateY="-5.194794">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:rotation="-36"
+            android:scaleX="-1"
+            android:scaleY="-1"
+            android:translateX="-5.194794"
+            android:translateY="-3.000109">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:rotation="72"
+            android:translateX="-5.196447"
+            android:translateY="3.000296">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:rotation="72"
+            android:translateX="-2.999566"
+            android:translateY="5.196548">
+            <group
+                android:rotation="18"
+                android:pivotX="3.157"
+                android:pivotY="-0.5">
+                <path
+                    android:pathData="M0 0v1h0.5z"
+                    android:fillColor="#FFCC00" />
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+            </group>
+            <group
+                android:rotation="72">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-0"
+                android:scaleX="-1">
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+        <group
+            android:rotation="-0"
+            android:scaleX="-1">
+            <group
+                android:translateX="-6">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="72">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                    <group
+                        android:rotation="-36"
+                        android:scaleX="-1"
+                        android:scaleY="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="36"
+                android:scaleX="-1"
+                android:scaleY="-1"
+                android:translateX="-3.000109"
+                android:translateY="-5.194794">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="72">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                    <group
+                        android:rotation="-36"
+                        android:scaleX="-1"
+                        android:scaleY="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="-36"
+                android:scaleX="-1"
+                android:scaleY="-1"
+                android:translateX="-5.194794"
+                android:translateY="-3.000109">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="72">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                    <group
+                        android:rotation="-36"
+                        android:scaleX="-1"
+                        android:scaleY="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="72"
+                android:translateX="-5.196447"
+                android:translateY="3.000296">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="72">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                    <group
+                        android:rotation="-36"
+                        android:scaleX="-1"
+                        android:scaleY="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                </group>
+            </group>
+            <group
+                android:rotation="72"
+                android:translateX="-2.999566"
+                android:translateY="5.196548">
+                <group
+                    android:rotation="18"
+                    android:pivotX="3.157"
+                    android:pivotY="-0.5">
+                    <path
+                        android:pathData="M0 0v1h0.5z"
+                        android:fillColor="#FFCC00" />
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                </group>
+                <group
+                    android:rotation="72">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-36"
+                    android:scaleX="-1"
+                    android:scaleY="-1">
+                    <group
+                        android:rotation="18"
+                        android:pivotX="3.157"
+                        android:pivotY="-0.5">
+                        <path
+                            android:pathData="M0 0v1h0.5z"
+                            android:fillColor="#FFCC00" />
+                    </group>
+                    <group
+                        android:rotation="-0"
+                        android:scaleX="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                    </group>
+                </group>
+                <group
+                    android:rotation="-0"
+                    android:scaleX="-1">
+                    <group
+                        android:rotation="72">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                    <group
+                        android:rotation="-36"
+                        android:scaleX="-1"
+                        android:scaleY="-1">
+                        <group
+                            android:rotation="18"
+                            android:pivotX="3.157"
+                            android:pivotY="-0.5">
+                            <path
+                                android:pathData="M0 0v1h0.5z"
+                                android:fillColor="#FFCC00" />
+                        </group>
+                        <group
+                            android:rotation="-0"
+                            android:scaleX="-1">
+                            <group
+                                android:rotation="18"
+                                android:pivotX="3.157"
+                                android:pivotY="-0.5">
+                                <path
+                                    android:pathData="M0 0v1h0.5z"
+                                    android:fillColor="#FFCC00" />
+                            </group>
+                        </group>
+                    </group>
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

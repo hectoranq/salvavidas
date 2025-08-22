@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "1023338983981",
+    "firebase_url": "https://savavidas-6b01c-default-rtdb.firebaseio.com",
+    "project_id": "savavidas-6b01c",
+    "storage_bucket": "savavidas-6b01c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023338983981:android:f7567e35a1570d82f87ea4",
+        "android_client_info": {
+          "package_name": "com.salvavidas.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1023338983981-futv7iqoijpsg67jhlupikvt69lhkuuc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.salvavidas.app",
+            "certificate_hash": "0825e4d836852a67eada855ba21ea1a560009ed1"
+          }
+        },
+        {
+          "client_id": "1023338983981-rakk33h3n4i8g3ltkq32utsn9ehgoq5b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.salvavidas.app",
+            "certificate_hash": "04a9ea14f3c343930039fbc7c7238b2697c33543"
+          }
+        },
+        {
+          "client_id": "1023338983981-i7omd0qmtoj8ofgckojvphrb570uckq0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvwfrdnr0kpfu2SgV13rrtfyCHa6eZif0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1023338983981-i7omd0qmtoj8ofgckojvphrb570uckq0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
